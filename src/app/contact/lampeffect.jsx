@@ -2,6 +2,7 @@
 import React from "react";
 import { motion } from "framer-motion";
 import { cn } from "../../lib/utils";
+import { TypewriterEffectSmooth } from "./typewriter-effect";
 
 export const LampContainer = ({ children, className }) => {
   return (
@@ -135,24 +136,22 @@ export const LampContainer = ({ children, className }) => {
 };
 
 export function LampEffect({ title, subtitle }) {
+  // Convert title to words array for typewriter effect
+  const titleWords = title.split(' ').map(word => ({ text: word }));
+
   return (
     <LampContainer>
       {/* =================== MAIN HEADING =================== */}
       {/* SIZES: text-5xl sm:text-6xl md:text-8xl lg:text-9xl (responsive heading sizes) */}
       {/* COLORS: from-gray-800 to-gray-600 (gradient text colors) */}
       {/* SPACING: mt-4 py-4 (top margin and vertical padding) */}
-      <motion.h1
-        initial={{ opacity: 0.5, y: 100 }}
-        whileInView={{ opacity: 1, y: 0 }}
-        transition={{
-          delay: 0.3,
-          duration: 0.8,
-          ease: "easeInOut",
-        }}
-        className="mt-4 bg-gradient-to-br from-gray-800 to-gray-600 py-4 bg-clip-text text-center text-5xl font-bold tracking-tight text-transparent sm:text-6xl md:text-8xl lg:text-9xl"
-      >
-        {title}
-      </motion.h1>
+      <div className="mt-4 py-4">
+        <TypewriterEffectSmooth
+          words={titleWords}
+          className="bg-gradient-to-br from-gray-800 to-gray-600 bg-clip-text text-center text-5xl font-bold tracking-tight text-transparent sm:text-6xl md:text-8xl lg:text-9xl"
+          cursorClassName="bg-gray-800"
+        />
+      </div>
 
       {/* =================== SUBTITLE =================== */}
       {/* SIZES: text-base sm:text-lg md:text-xl lg:text-2xl (responsive subtitle sizes) */}
