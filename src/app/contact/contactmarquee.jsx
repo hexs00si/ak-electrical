@@ -1,6 +1,6 @@
 'use client';
 
-import { contactMarqueeData } from '@/data/contactmarquee';
+import { contactMarqueeData } from '../../data/contactmarquee';
 import { Mail, Instagram, Phone } from 'lucide-react';
 
 const ContactMarquee = ({ 

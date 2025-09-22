@@ -1,6 +1,7 @@
 import { LampEffect } from './lampeffect';
 import { contactData } from '../../data/contact';
 import ContactMarquee from './contactmarquee';  
+import ContactDetailsSection from './contactDetailsSection';
 
 export default function Contact() {
   return (
@@ -10,6 +11,7 @@ export default function Contact() {
         subtitle={contactData.subtitle}
       />
     <ContactMarquee className='bg-blue-400'/>
+    <ContactDetailsSection />
     </div>
   );
 }
