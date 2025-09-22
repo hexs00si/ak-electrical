@@ -2,7 +2,7 @@
 
 import { motion } from 'framer-motion';
 import { MapPin, Phone, Mail, Clock } from 'lucide-react';
-import { contactDetailsData } from '../../data/contactDetails';
+import { contactDetailsData } from '../../data/contactdetails';
 
 const ContactDetailsSection = ({ className = "", animationDelay = 0.2 }) => {
   const { 
