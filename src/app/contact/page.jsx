@@ -7,8 +7,8 @@ export default function Contact() {
   return (
    <div className="min-h-screen">
       <LampEffect
-        title={contactData.title}
-        subtitle={contactData.subtitle}
+        title={contactData.hero.title}
+        subtitle={contactData.hero.subtitle}
       />
     <ContactMarquee className='bg-blue-400'/>
     <ContactDetailsSection />

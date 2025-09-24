@@ -1,6 +1,7 @@
 "use client";
 import { motion } from "framer-motion";
 import { cn } from "../../../lib/utils";
+import { TypewriterEffectSmooth } from "../../../app/contact/typewriter-effect";
 
 export const LampContainer = ({ children, className }) => {
   return (
