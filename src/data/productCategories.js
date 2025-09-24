@@ -115,6 +115,73 @@ export const productCategories = {
     },
   },
 
+  "decorative-lighting": {
+    title: "Decorative Lighting",
+    subtitle:
+      "Explore our designer decorative lighting collection featuring premium fixtures that combine style and functionality.",
+    slug: "decorative-lighting",
+    heroImages: [
+      {
+        url: "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?q=80&w=1600&auto=format&fit=crop",
+        alt: "Designer decorative lighting fixtures",
+        title: "Premium Designer Fixtures",
+      },
+      {
+        url: "https://images.unsplash.com/photo-1524484485831-a92ffc0de03f?q=80&w=1600&auto=format&fit=crop",
+        alt: "Decorative pendant lights",
+        title: "Decorative Pendants",
+      },
+      {
+        url: "https://images.unsplash.com/photo-1558002038-1055c1eb5cd1?q=80&w=1600&auto=format&fit=crop",
+        alt: "Artistic lighting installations",
+        title: "Artistic Installations",
+      },
+    ],
+    categories: [
+      {
+        id: "designer-chandeliers",
+        title: "Designer Chandeliers",
+        description:
+          "Artistic statement pieces that blend luxury with contemporary design.",
+        image:
+          "https://images.unsplash.com/photo-1558002038-1055c1eb5cd1?q=80&w=800&auto=format&fit=crop",
+        brand: "Designer Collection",
+      },
+      {
+        id: "decorative-pendants",
+        title: "Decorative Pendants",
+        description:
+          "Unique suspended fixtures perfect for creating focal points in any room.",
+        image:
+          "https://images.unsplash.com/photo-1565814329452-e1efa11c5b89?q=80&w=800&auto=format&fit=crop",
+        brand: "Artistic Series",
+      },
+      {
+        id: "accent-lighting",
+        title: "Accent Lighting",
+        description:
+          "Creative lighting solutions to highlight architectural features and artwork.",
+        image:
+          "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=800&auto=format&fit=crop",
+        brand: "Feature Lights",
+      },
+      {
+        id: "decorative-wall-sconces",
+        title: "Decorative Wall Sconces",
+        description:
+          "Stylish wall-mounted fixtures adding character and ambient lighting.",
+        image:
+          "https://images.unsplash.com/photo-1524484485831-a92ffc0de03f?q=80&w=800&auto=format&fit=crop",
+        brand: "Wall Art Lighting",
+      },
+    ],
+    educationalSection: {
+      title: "The Art of Decorative Lighting",
+      content:
+        "Decorative lighting isn't just about illumination—it's about creating an atmosphere and making a design statement. The key is to think of these fixtures as functional art pieces that serve dual purposes. Consider the scale and proportion: a grand chandelier can anchor a large dining room, while delicate pendant lights work beautifully in intimate spaces. Layer your decorative lighting with dimmers to control mood and intensity throughout the day. Remember that decorative fixtures are often the jewelry of your room—they should complement your overall design theme while adding that special sparkle that makes your space uniquely yours.",
+    },
+  },
+
   switches: {
     title: "Switches & Sockets",
     subtitle:

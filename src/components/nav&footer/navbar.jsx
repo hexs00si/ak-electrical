@@ -1,4 +1,5 @@
 "use client";
+import { navbarData } from "@/data/navbar";
 import { ArrowUpRight, ChevronDown, Menu, X } from "lucide-react";
 import { motion } from "motion/react";
 import { useEffect, useState } from "react";
@@ -10,91 +11,8 @@ const Navbar = () => {
   const [isScrolled, setIsScrolled] = useState(false);
   const [showProductsMenu, setShowProductsMenu] = useState(false);
 
-  const [showServicesMenu, setShowServicesMenu] = useState(false);
-
-  const navItems = [
-    { name: "Home", href: "/" },
-    {
-      name: "Products",
-      href: "/products",
-      hasDropdown: true,
-      type: "products",
-    },
-    {
-      name: "Services",
-      href: "/services",
-      hasDropdown: true,
-      type: "services",
-    },
-    { name: "About", href: "/about" },
-    { name: "Contact", href: "/contact" },
-  ];
-
-  const productCategories = [
-    {
-      name: "Smart Switches",
-      href: "/products/switches",
-      description: "App control & voice integration",
-    },
-    {
-      name: "LED Lighting",
-      href: "/products/lighting",
-      description: "Energy-efficient solutions",
-    },
-    {
-      name: "Home Automation",
-      href: "/products/automation",
-      description: "Complete smart systems",
-    },
-    {
-      name: "Security Systems",
-      href: "/products/security",
-      description: "Smart monitoring solutions",
-    },
-    {
-      name: "Solar Solutions",
-      href: "/products/solar",
-      description: "Sustainable power systems",
-    },
-    {
-      name: "Wires & Cables",
-      href: "/products/wires",
-      description: "Professional grade wiring",
-    },
-  ];
-
-  const servicesData = [
-    {
-      name: "Residential Wiring",
-      href: "/services/residential",
-      description: "Complete home electrical solutions",
-    },
-    {
-      name: "Commercial Solutions",
-      href: "/services/commercial",
-      description: "Business electrical systems",
-    },
-    {
-      name: "Smart Automation",
-      href: "/services/automation",
-      description: "Intelligent home systems",
-    },
-    {
-      name: "Emergency Services",
-      href: "/services/emergency",
-      description: "24/7 electrical support",
-    },
-    {
-      name: "Lighting Design",
-      href: "/services/lighting",
-      description: "Custom lighting solutions",
-    },
-    {
-      name: "Maintenance Plans",
-      href: "/services/maintenance",
-      description: "Preventive electrical care",
-    },
-  ];
+  const { brand, navItems, productCategories, productsDropdown, cta } =
+    navbarData;
 
   useEffect(() => {
     const controlNavbar = () => {
@@ -182,14 +100,16 @@ const Navbar = () => {
             WebkitBackdropFilter: "blur(20px) saturate(180%)",
           }}
         >
-          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div className="flex justify-between items-center h-16 lg:h-18">
+          <div className="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8">
+            <div className="flex justify-between items-center h-14 sm:h-16 lg:h-18">
               {/* Logo */}
               <div className="flex items-center min-w-0 flex-shrink-0">
-                <a href="/" className="flex items-center group">
-                  <div className="text-2xl font-light text-white group-hover:text-blue-400 transition-colors duration-300">
-                    AK Electrical
-                  </div>
+                <a href={brand.href} className="flex items-center group">
+                  <img
+                    src="/logo.png"
+                    alt="AK Electrical"
+                    className="h-8 sm:h-10 w-auto group-hover:scale-105 transition-transform duration-300"
+                  />
                 </a>
               </div>
 
@@ -202,23 +122,19 @@ const Navbar = () => {
                         <div
                           className="relative"
                           onMouseEnter={() =>
-                            item.type === "products"
-                              ? setShowProductsMenu(true)
-                              : setShowServicesMenu(true)
+                            item.type === "products" &&
+                            setShowProductsMenu(true)
                           }
                           onMouseLeave={() =>
-                            item.type === "products"
-                              ? setShowProductsMenu(false)
-                              : setShowServicesMenu(false)
+                            item.type === "products" &&
+                            setShowProductsMenu(false)
                           }
                         >
                           <button className="flex items-center gap-2 px-4 lg:px-6 py-3 text-white hover:text-blue-400 font-light text-sm transition-all duration-300 rounded-full hover:bg-white/10 group">
                             {item.name}
                             <ChevronDown
                               className={`w-4 h-4 transition-transform duration-300 ${
-                                (item.type === "products" &&
-                                  showProductsMenu) ||
-                                (item.type === "services" && showServicesMenu)
+                                item.type === "products" && showProductsMenu
                                   ? "rotate-180"
                                   : ""
                               }`}
@@ -228,8 +144,7 @@ const Navbar = () => {
                           {/* Minimal Dropdown Menu */}
                           <div
                             className={`absolute top-full left-1/2 -translate-x-1/2 mt-3 w-80 transition-all duration-300 ${
-                              (item.type === "products" && showProductsMenu) ||
-                              (item.type === "services" && showServicesMenu)
+                              item.type === "products" && showProductsMenu
                                 ? "opacity-100 visible translate-y-0"
                                 : "opacity-0 invisible -translate-y-2"
                             }`}
@@ -245,19 +160,18 @@ const Navbar = () => {
                               {/* Header */}
                               <div className="mb-4">
                                 <h3 className="text-lg font-light text-white mb-1">
-                                  {item.type === "products"
-                                    ? "Our Products"
-                                    : "Our Services"}
+                                  {productsDropdown.header.title}
                                 </h3>
-                                <div className="w-12 h-0.5 bg-gradient-to-r from-blue-500/70 to-transparent" />
+                                <div
+                                  className={
+                                    productsDropdown.header.dividerClass
+                                  }
+                                />
                               </div>
 
                               {/* Items Grid */}
                               <div className="space-y-2 mb-4">
-                                {(item.type === "products"
-                                  ? productCategories
-                                  : servicesData
-                                ).map((menuItem, idx) => (
+                                {productCategories.map((menuItem, idx) => (
                                   <motion.a
                                     key={menuItem.name}
                                     href={menuItem.href}
@@ -281,17 +195,6 @@ const Navbar = () => {
                                   </motion.a>
                                 ))}
                               </div>
-
-                              {/* Footer */}
-                              <div className="pt-3 border-t border-white/10">
-                                <a
-                                  href={item.href}
-                                  className="flex items-center justify-center gap-2 text-blue-400 hover:text-blue-300 text-sm font-light transition-all duration-200 group"
-                                >
-                                  View All {item.name}
-                                  <ArrowUpRight className="w-4 h-4 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform duration-200" />
-                                </a>
-                              </div>
                             </div>
                           </div>
                         </div>
@@ -312,10 +215,10 @@ const Navbar = () => {
               {/* CTA Button */}
               <div className="hidden lg:flex items-center">
                 <a
-                  href="/contact"
+                  href={cta.href}
                   className="bg-white text-black font-medium px-6 py-3 rounded-full transition-all duration-500 hover:bg-gray-100 hover:shadow-lg hover:shadow-white/10 hover:scale-105 text-sm"
                 >
-                  Get Quote
+                  {cta.text}
                 </a>
               </div>
 
@@ -324,11 +227,12 @@ const Navbar = () => {
                 <button
                   onClick={() => setIsMenuOpen(!isMenuOpen)}
                   className="relative p-2 text-white hover:text-blue-400 focus:outline-none transition-all duration-300 rounded-lg hover:bg-white/10"
+                  aria-label="Toggle mobile menu"
                 >
                   {isMenuOpen ? (
-                    <X className="w-6 h-6" />
+                    <X className="w-5 h-5 sm:w-6 sm:h-6" />
                   ) : (
-                    <Menu className="w-6 h-6" />
+                    <Menu className="w-5 h-5 sm:w-6 sm:h-6" />
                   )}
                 </button>
               </div>
@@ -338,58 +242,44 @@ const Navbar = () => {
           {/* Mobile Navigation */}
           <div
             className={`md:hidden overflow-hidden transition-all duration-500 ease-in-out ${
-              isMenuOpen ? "max-h-[600px] opacity-100" : "max-h-0 opacity-0"
+              isMenuOpen ? "max-h-[700px] opacity-100" : "max-h-0 opacity-0"
             }`}
           >
-            <div className="px-4 sm:px-6 lg:px-8 pb-6 space-y-2 border-t border-white/10 mt-2">
+            <div className="px-3 sm:px-6 pb-4 sm:pb-6 space-y-1 sm:space-y-2 border-t border-white/10 mt-2">
               {navItems.map((item, index) => (
                 <div key={item.name}>
                   {item.hasDropdown ? (
                     <div className="space-y-2">
                       <a
                         href={item.href}
-                        className="flex items-center justify-between px-4 py-4 text-white hover:text-blue-400 hover:bg-white/10 font-light transition-all duration-300 rounded-xl"
+                        className="flex items-center justify-between px-3 sm:px-4 py-3 sm:py-4 text-white hover:text-blue-400 hover:bg-white/10 font-light transition-all duration-300 rounded-xl"
                         onClick={() => setIsMenuOpen(false)}
                       >
                         {item.name}
                       </a>
-                      <div className="ml-2 space-y-1">
-                        {(item.type === "products"
-                          ? productCategories
-                          : servicesData
-                        )
-                          .slice(0, 4)
-                          .map((menuItem) => (
-                            <a
-                              key={menuItem.name}
-                              href={menuItem.href}
-                              className="flex items-center justify-between px-4 py-2 text-gray-300 hover:text-blue-400 hover:bg-white/5 text-sm transition-all duration-300 rounded-lg"
-                              onClick={() => setIsMenuOpen(false)}
-                            >
-                              <div>
-                                <div className="font-light">
-                                  {menuItem.name}
-                                </div>
-                                <div className="text-xs text-gray-500 font-light">
-                                  {menuItem.description}
-                                </div>
+                      <div className="ml-1 sm:ml-2 space-y-1">
+                        {productCategories.map((menuItem) => (
+                          <a
+                            key={menuItem.name}
+                            href={menuItem.href}
+                            className="flex items-center justify-between px-3 sm:px-4 py-2 text-gray-300 hover:text-blue-400 hover:bg-white/5 text-sm transition-all duration-300 rounded-lg"
+                            onClick={() => setIsMenuOpen(false)}
+                          >
+                            <div>
+                              <div className="font-light">{menuItem.name}</div>
+                              <div className="text-xs text-gray-500 font-light">
+                                {menuItem.description}
                               </div>
-                              <ArrowUpRight className="w-3 h-3 text-gray-500" />
-                            </a>
-                          ))}
-                        <a
-                          href={item.href}
-                          className="block px-4 py-2 text-blue-400 hover:text-blue-300 text-sm font-light transition-colors duration-300"
-                          onClick={() => setIsMenuOpen(false)}
-                        >
-                          View All {item.name} →
-                        </a>
+                            </div>
+                            <ArrowUpRight className="w-3 h-3 text-gray-500" />
+                          </a>
+                        ))}
                       </div>
                     </div>
                   ) : (
                     <a
                       href={item.href}
-                      className="block px-4 py-4 text-white hover:text-blue-400 hover:bg-white/10 font-light transition-all duration-300 rounded-xl"
+                      className="block px-3 sm:px-4 py-3 sm:py-4 text-white hover:text-blue-400 hover:bg-white/10 font-light transition-all duration-300 rounded-xl"
                       onClick={() => setIsMenuOpen(false)}
                     >
                       {item.name}
@@ -399,13 +289,13 @@ const Navbar = () => {
               ))}
 
               {/* Mobile CTA */}
-              <div className="pt-4 px-4">
+              <div className="pt-3 sm:pt-4 px-3 sm:px-4">
                 <a
-                  href="/contact"
-                  className="w-full bg-white text-black font-medium py-4 px-6 rounded-full transition-all duration-300 hover:bg-gray-100 text-center block"
+                  href={cta.href}
+                  className="w-full bg-white text-black font-medium py-3 sm:py-4 px-4 sm:px-6 rounded-full transition-all duration-300 hover:bg-gray-100 text-center block text-sm sm:text-base"
                   onClick={() => setIsMenuOpen(false)}
                 >
-                  Get Quote
+                  {cta.text}
                 </a>
               </div>
             </div>

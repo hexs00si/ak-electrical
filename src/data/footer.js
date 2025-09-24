@@ -1,54 +1,86 @@
+import {
+  Facebook,
+  Instagram,
+  Linkedin,
+  Mail,
+  MapPin,
+  Phone,
+  Twitter,
+} from "lucide-react";
+
 export const footerData = {
+  // Company Information
   company: {
-    name: "AK Electricals",
-    tagline: "The Trusted Name for Premium Electricals in the Tricity Region",
+    name: "AK Electrical",
     description:
-      "Your trusted partner for premium electrical products and solutions. We provide expert guidance and quality products to power your spaces.",
+      "Professional electrical services with uncompromising quality standards. Transforming spaces through innovative electrical solutions.",
   },
 
-  contact: {
-    address: "SCO - 5, Sector:82 JLPL, Punjab 160062",
-    phone: ["9872993398", "8307308139"],
-    email: "info@akelectricals.com",
-    hours: {
-      weekdays: "Mon - Sat: 9:00 am - 8:00 pm",
-      sunday: "Sun: 9:00 am - 1:30 pm",
-    },
-  },
-
+  // Quick Links Navigation
   quickLinks: [
-    { name: "About Us", href: "#about" },
-    { name: "Products", href: "#products" },
-    { name: "Brands", href: "#brands" },
-    { name: "Contact", href: "#contact" },
-    { name: "FAQ", href: "#faq" },
+    { name: "Home", href: "/" },
+    { name: "About Us", href: "/about" },
+    { name: "Products", href: "/products" },
+    { name: "Contact", href: "/contact" },
   ],
 
-  brands: [
-    "Goldmedal",
-    "Schneider Electric",
-    "LEDLum",
-    "Atomberg",
-    "AO Smith",
-    "RR Kabel",
-    "KEI Industries",
+  // Products Links
+  products: [
+    { name: "Appliances", href: "/products/appliances" },
+    { name: "Decorative Lighting", href: "/products/decorative-lighting" },
+    { name: "Lighting", href: "/products/lighting" },
+    { name: "Switches", href: "/products/switches" },
+    { name: "Wires And Cables", href: "/products/wires" },
   ],
 
-  services: [
-    "Electrical Switches",
-    "LED Lighting Solutions",
-    "Ceiling Fans",
-    "Water Heaters",
-    "Wires & Cables",
-    "Decorative Lighting",
+  // Contact Information
+  contact: [
+    { icon: Phone, text: "+91 9872993398", href: "tel:+919872993398" },
+    {
+      icon: Mail,
+      text: "info@akelectrical.com",
+      href: "mailto:info@akelectrical.com",
+    },
+    { icon: MapPin, text: "Greater Metro Area", href: "#" },
   ],
 
-  copyright: `© ${new Date().getFullYear()} AK Electricals. All rights reserved.`,
+  // Social Media Links
+  socialMedia: [
+    { icon: Facebook, href: "#", label: "Facebook" },
+    { icon: Twitter, href: "#", label: "Twitter" },
+    { icon: Instagram, href: "#", label: "Instagram" },
+    { icon: Linkedin, href: "#", label: "LinkedIn" },
+  ],
 
-  socialMedia: {
-    facebook: "#",
-    instagram: "#",
-    whatsapp: "https://wa.me/919872993398",
-    linkedin: "#",
+  // Newsletter Section
+  newsletter: {
+    title: "Stay Updated",
+    description:
+      "Subscribe to our newsletter for the latest electrical tips, industry insights, and exclusive offers",
+    placeholder: "Enter your email address",
+    buttonText: "Subscribe",
+  },
+
+  // CTA Button
+  cta: {
+    text: "24/7 Emergency Service",
+  },
+
+  // Footer Bottom
+  bottom: {
+    copyright: "© 2025 AK Electrical. All rights reserved.",
+    legalLinks: [
+      { title: "Privacy Policy", href: "#" },
+      { title: "Terms of Service", href: "#" },
+      { title: "Cookie Policy", href: "#" },
+    ],
+  },
+
+  // Section Headers
+  headers: {
+    socialMedia: "Follow Us",
+    quickLinks: "Quick Links",
+    products: "Our Products",
+    contact: "Get In Touch",
   },
 };

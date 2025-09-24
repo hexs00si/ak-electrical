@@ -1,57 +1,11 @@
 "use client";
+import { homeSectionsData } from "@/data/homeSections";
 import { motion } from "motion/react";
 import { useEffect, useState } from "react";
 
 const HomeTestimonials = () => {
   const [currentTestimonial, setCurrentTestimonial] = useState(0);
-
-  const testimonials = [
-    {
-      name: "Sarah Johnson",
-      position: "Homeowner",
-      image:
-        "https://images.unsplash.com/photo-1494790108755-2616b612b786?w=80&h=80&fit=crop&crop=face",
-      content:
-        "AK Electricals transformed our home with their smart lighting solutions. The team was professional, efficient, and the results exceeded our expectations.",
-      rating: 5,
-    },
-    {
-      name: "Michael Chen",
-      position: "Business Owner",
-      image:
-        "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=80&h=80&fit=crop&crop=face",
-      content:
-        "Outstanding commercial electrical work. They completed our office renovation on time and within budget. Highly recommend their services.",
-      rating: 5,
-    },
-    {
-      name: "Emma Davis",
-      position: "Interior Designer",
-      image:
-        "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=80&h=80&fit=crop&crop=face",
-      content:
-        "Working with AK Electricals on multiple projects has been a pleasure. Their attention to detail and quality craftsmanship is unmatched.",
-      rating: 5,
-    },
-    {
-      name: "David Wilson",
-      position: "Property Manager",
-      image:
-        "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=80&h=80&fit=crop&crop=face",
-      content:
-        "Reliable, professional, and always available for emergencies. AK Electricals is our go-to electrical contractor for all properties.",
-      rating: 5,
-    },
-    {
-      name: "Lisa Thompson",
-      position: "Homeowner",
-      image:
-        "https://images.unsplash.com/photo-1544725176-7c40e5a71c5e?w=80&h=80&fit=crop&crop=face",
-      content:
-        "The smart home automation they installed has completely changed how we live. Excellent service from start to finish.",
-      rating: 5,
-    },
-  ];
+  const { header, items: testimonials } = homeSectionsData.testimonials;
 
   useEffect(() => {
     const timer = setInterval(() => {
@@ -92,12 +46,11 @@ const HomeTestimonials = () => {
           className="text-center mb-20"
         >
           <h2 className="text-4xl md:text-5xl font-light text-white mb-6 leading-tight">
-            What Our Customers Say
+            {header.title}
           </h2>
           <div className="w-24 h-0.5 bg-gradient-to-r from-transparent via-blue-500 to-transparent mx-auto mb-8" />
           <p className="text-xl text-gray-400 max-w-3xl mx-auto font-light">
-            Trusted by homeowners and businesses for quality electrical
-            solutions
+            {header.subtitle}
           </p>
         </motion.div>
 

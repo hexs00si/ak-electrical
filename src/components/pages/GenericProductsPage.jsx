@@ -1,5 +1,7 @@
 "use client";
+import ProductGallery from "@/components/common/ProductGallery";
 import { productCategories } from "@/data/productCategories";
+import { getProductImages } from "@/data/productImages";
 import { ArrowRightIcon } from "@heroicons/react/24/outline";
 import { motion } from "motion/react";
 import Link from "next/link";
@@ -288,6 +290,12 @@ const GenericProductsPage = ({ categoryKey }) => {
           </div>
         </div>
       </section>
+
+      {/* Product Gallery Section */}
+      <ProductGallery
+        images={getProductImages(categoryKey)}
+        title={`${category.title} Gallery`}
+      />
 
       {/* Educational Section */}
       <EducationalSection section={category.educationalSection} />

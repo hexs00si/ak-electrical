@@ -1,67 +1,19 @@
 "use client";
+import { homeSectionsData } from "@/data/homeSections";
 import { ArrowUpRight, Clock } from "lucide-react";
 import { motion } from "motion/react";
 
 const HomeProducts = () => {
-  const products = [
-    {
-      id: 1,
-      title: "Smart Switches",
-      description:
-        "Premium smart switches with app control and voice integration for modern homes.",
-      image:
-        "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600&h=400&fit=crop",
-      comingSoon: false,
-    },
-    {
-      id: 2,
-      title: "LED Lighting",
-      description:
-        "Energy-efficient LED solutions with customizable brightness and color temperature.",
-      image:
-        "https://images.unsplash.com/photo-1524484485831-a92ffc0de03f?w=600&h=400&fit=crop",
-      comingSoon: false,
-    },
-    {
-      id: 3,
-      title: "Home Automation",
-      description:
-        "Complete home automation systems for ultimate convenience and control.",
-      image:
-        "https://images.unsplash.com/photo-1558002403-489f4c97b50b?w=600&h=400&fit=crop",
-      comingSoon: true,
-    },
-    {
-      id: 4,
-      title: "Security Systems",
-      description:
-        "Advanced electrical security solutions with smart monitoring capabilities.",
-      image:
-        "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=600&h=400&fit=crop",
-      comingSoon: false,
-    },
-    {
-      id: 5,
-      title: "Solar Solutions",
-      description:
-        "Sustainable solar power systems for residential and commercial applications.",
-      image:
-        "https://images.unsplash.com/photo-1509391366360-2e959784a276?w=600&h=400&fit=crop",
-      comingSoon: true,
-    },
-  ];
+  const { header, products } = homeSectionsData.products;
 
   const ProductCard = ({ product, index, isLarge = false }) => {
     return (
-      <motion.div
+      <motion.a
+        href={product.href}
         initial={{ opacity: 0, y: 20 }}
         whileInView={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.7, delay: index * 0.1 }}
-        className={`
-          group relative overflow-hidden rounded-3xl cursor-pointer
-          ${isLarge ? "h-[600px]" : "h-[400px]"}
-          hover:shadow-2xl hover:shadow-blue-500/20 transition-all duration-700 hover:-translate-y-2
-        `}
+        className="group relative overflow-hidden rounded-3xl cursor-pointer w-full h-full hover:shadow-2xl hover:shadow-blue-500/20 transition-all duration-700 hover:-translate-y-2 block"
       >
         <div className="absolute inset-0">
           <img
@@ -107,7 +59,7 @@ const HomeProducts = () => {
             </div>
           </div>
         </div>
-      </motion.div>
+      </motion.a>
     );
   };
 
@@ -122,31 +74,39 @@ const HomeProducts = () => {
           className="text-center mb-20"
         >
           <h2 className="text-4xl md:text-5xl font-light text-white mb-6 leading-tight">
-            Premium Products
+            {header.title}
           </h2>
           <div className="w-24 h-0.5 bg-gradient-to-r from-transparent via-blue-500 to-transparent mx-auto mb-8" />
           <p className="text-xl text-gray-400 max-w-3xl mx-auto font-light">
-            Discover our curated collection of premium electrical products from
-            trusted brands
+            {header.subtitle}
           </p>
         </motion.div>
 
-        {/* Products Showcase */}
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-7xl mx-auto mb-16">
-          {/* Large Featured Card */}
-          <div className="lg:col-span-1 lg:row-span-2">
+        {/* Products Showcase - Bento Grid */}
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-6 gap-6 max-w-7xl mx-auto mb-16">
+          {/* Large Featured Card - Smart Switches */}
+          <div className="lg:col-span-3 lg:row-span-2 h-[824px]">
             <ProductCard product={products[0]} index={0} isLarge={true} />
           </div>
 
-          {/* Regular Cards */}
-          <div className="lg:col-span-2 grid grid-cols-1 md:grid-cols-2 gap-8 content-start">
-            {products.slice(1).map((product, index) => (
-              <ProductCard
-                key={product.id}
-                product={product}
-                index={index + 1}
-              />
-            ))}
+          {/* LED Lighting - Top Right */}
+          <div className="lg:col-span-3 lg:row-span-1 h-[400px]">
+            <ProductCard product={products[1]} index={1} />
+          </div>
+
+          {/* Home Automation - Middle Right */}
+          <div className="lg:col-span-3 lg:row-span-1 h-[400px]">
+            <ProductCard product={products[2]} index={2} />
+          </div>
+
+          {/* Security Systems - Bottom Left of remaining space */}
+          <div className="lg:col-span-3 lg:row-span-1 h-[400px]">
+            <ProductCard product={products[3]} index={3} />
+          </div>
+
+          {/* Solar Solutions - Bottom Right of remaining space */}
+          <div className="lg:col-span-3 lg:row-span-1 h-[400px]">
+            <ProductCard product={products[4]} index={4} />
           </div>
         </div>
 

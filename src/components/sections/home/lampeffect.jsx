@@ -1,7 +1,7 @@
 "use client";
 import { motion } from "framer-motion";
-import { cn } from "../../../lib/utils";
 import { TypewriterEffectSmooth } from "../../../app/contact/typewriter-effect";
+import { cn } from "../../../lib/utils";
 
 export const LampContainer = ({ children, className }) => {
   return (
@@ -21,7 +21,6 @@ export const LampContainer = ({ children, className }) => {
       {/* REMOVED flex-1 to prevent taking up excessive space */}
       {/* FIXED HEIGHT: h-64 (giving it a fixed height instead of flex-1) */}
       <div className="relative flex w-full h-64 scale-y-60 sm:scale-y-55 md:scale-y-60 items-center justify-center isolate z-0 ">
-
         {/* =================== LEFT LAMP CONE =================== */}
         {/* COLOR: from-blue-600 (change to modify left lamp color) */}
         {/* WIDTH: w-[30rem] (lamp cone width) */}
@@ -136,7 +135,7 @@ export const LampContainer = ({ children, className }) => {
 
 export function LampEffect({ title, subtitle }) {
   // Convert title to words array for typewriter effect
-  const titleWords = title.split(' ').map(word => ({ text: word }));
+  const titleWords = title.split(" ").map((word) => ({ text: word }));
 
   return (
     <LampContainer>
@@ -170,6 +169,5 @@ export function LampEffect({ title, subtitle }) {
         {subtitle}
       </motion.p>
     </LampContainer>
-    
   );
 }

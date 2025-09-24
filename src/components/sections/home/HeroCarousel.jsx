@@ -1,37 +1,12 @@
 "use client";
+import { homeSectionsData } from "@/data/homeSections";
 import { motion } from "motion/react";
 import { useEffect, useState } from "react";
 
 const HeroCarousel = () => {
   const [currentSlide, setCurrentSlide] = useState(0);
   const [isAutoPlaying, setIsAutoPlaying] = useState(true);
-
-  const heroData = [
-    {
-      id: "power",
-      title: "Power Solutions",
-      desc: "Premium electrical installations for modern spaces",
-      img: "https://images.unsplash.com/photo-1621905251918-48416bd8575a?w=1900&h=1080&fit=crop",
-    },
-    {
-      id: "lighting",
-      title: "Smart Lighting",
-      desc: "Intelligent lighting systems that adapt to your lifestyle",
-      img: "https://images.unsplash.com/photo-1524484485831-a92ffc0de03f?w=1900&h=1080&fit=crop",
-    },
-    {
-      id: "automation",
-      title: "Home Automation",
-      desc: "Complete smart home solutions for ultimate convenience",
-      img: "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=1900&h=1080&fit=crop",
-    },
-    {
-      id: "commercial",
-      title: "Commercial Systems",
-      desc: "Professional electrical solutions for businesses",
-      img: "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=1900&h=1080&fit=crop",
-    },
-  ];
+  const heroData = homeSectionsData.heroCarousel.slides;
 
   useEffect(() => {
     if (isAutoPlaying) {

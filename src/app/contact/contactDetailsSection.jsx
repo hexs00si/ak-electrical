@@ -1,19 +1,19 @@
-'use client';
+"use client";
 
-import { motion } from 'framer-motion';
-import { MapPin, Phone, Mail, Clock } from 'lucide-react';
-import { contactDetailsData } from '../../data/contactDetails';
+import { motion } from "framer-motion";
+import { Clock, Mail, MapPin, Phone } from "lucide-react";
+import { contactDetailsData } from "../../data/contactDetails";
 
 const ContactDetailsSection = ({ className = "", animationDelay = 0.2 }) => {
-  const { 
-    sectionTitle, 
-    mapTitle, 
-    address, 
-    phones, 
-    email, 
-    hours, 
-    mapEmbedUrl, 
-    mapDescription 
+  const {
+    sectionTitle,
+    mapTitle,
+    address,
+    phones,
+    email,
+    hours,
+    mapEmbedUrl,
+    mapDescription,
   } = contactDetailsData;
 
   // Handle email click
@@ -34,9 +34,9 @@ const ContactDetailsSection = ({ className = "", animationDelay = 0.2 }) => {
       transition: {
         delay: animationDelay,
         staggerChildren: 0.15,
-        duration: 0.8
-      }
-    }
+        duration: 0.8,
+      },
+    },
   };
 
   const itemVariants = {
@@ -44,11 +44,11 @@ const ContactDetailsSection = ({ className = "", animationDelay = 0.2 }) => {
     visible: {
       opacity: 1,
       y: 0,
-      transition: { 
+      transition: {
         duration: 0.6,
-        ease: "easeOut"
-      }
-    }
+        ease: "easeOut",
+      },
+    },
   };
 
   const leftColumnVariants = {
@@ -56,12 +56,12 @@ const ContactDetailsSection = ({ className = "", animationDelay = 0.2 }) => {
     visible: {
       opacity: 1,
       x: 0,
-      transition: { 
-        duration: 1.0, 
+      transition: {
+        duration: 1.0,
         delay: animationDelay + 0.3,
-        ease: "easeOut"
-      }
-    }
+        ease: "easeOut",
+      },
+    },
   };
 
   const rightColumnVariants = {
@@ -69,12 +69,12 @@ const ContactDetailsSection = ({ className = "", animationDelay = 0.2 }) => {
     visible: {
       opacity: 1,
       x: 0,
-      transition: { 
-        duration: 1.0, 
+      transition: {
+        duration: 1.0,
         delay: animationDelay + 0.5,
-        ease: "easeOut"
-      }
-    }
+        ease: "easeOut",
+      },
+    },
   };
 
   return (
@@ -102,23 +102,29 @@ const ContactDetailsSection = ({ className = "", animationDelay = 0.2 }) => {
             box-shadow: 0 0 20px rgba(249, 168, 37, 0.3);
           }
         }
-        
+
         .map-glow-border {
           position: relative;
           border-radius: 12px;
           overflow: hidden;
         }
-        
+
         .map-glow-border::before {
-          content: '';
+          content: "";
           position: absolute;
           inset: -3px;
           padding: 3px;
-          background: linear-gradient(45deg, transparent 20%, #F9A825, transparent 80%);
+          background: linear-gradient(
+            45deg,
+            transparent 20%,
+            #f9a825,
+            transparent 80%
+          );
           background-size: 300% 300%;
           animation: mapGlow 4s linear infinite;
           border-radius: inherit;
-          -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+          -webkit-mask: linear-gradient(#fff 0 0) content-box,
+            linear-gradient(#fff 0 0);
           -webkit-mask-composite: xor;
           mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
           mask-composite: exclude;
@@ -127,7 +133,7 @@ const ContactDetailsSection = ({ className = "", animationDelay = 0.2 }) => {
 
       <motion.section
         className={`py-16 lg:py-24 ${className}`}
-        style={{ backgroundColor: '#0D2C54' }}
+        style={{ backgroundColor: "#0D2C54" }}
         variants={containerVariants}
         initial="hidden"
         whileInView="visible"
@@ -135,18 +141,17 @@ const ContactDetailsSection = ({ className = "", animationDelay = 0.2 }) => {
       >
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-start">
-            
             {/* Left Column - Contact Details */}
             <motion.div
               className="space-y-8 lg:pr-8"
               variants={leftColumnVariants}
             >
               <motion.div variants={itemVariants}>
-                <h2 
+                <h2
                   className="font-semibold text-3xl lg:text-4xl mb-8"
-                  style={{ 
-                    fontFamily: 'Poppins, sans-serif',
-                    color: '#FFFFFF'
+                  style={{
+                    fontFamily: "Poppins, sans-serif",
+                    color: "#FFFFFF",
                   }}
                 >
                   {sectionTitle}
@@ -160,33 +165,34 @@ const ContactDetailsSection = ({ className = "", animationDelay = 0.2 }) => {
                 whileHover={{ scale: 1.02 }}
                 transition={{ duration: 0.2 }}
               >
-                <div 
+                <div
                   className="flex-shrink-0 p-3 rounded-lg transition-all duration-300"
-                  style={{ 
-                    backgroundColor: 'rgba(249, 168, 37, 0.1)',
-                    border: '1px solid rgba(249, 168, 37, 0.3)'
+                  style={{
+                    backgroundColor: "rgba(249, 168, 37, 0.1)",
+                    border: "1px solid rgba(249, 168, 37, 0.3)",
                   }}
                 >
-                  <MapPin className="w-6 h-6" style={{ color: '#F9A825' }} />
+                  <MapPin className="w-6 h-6" style={{ color: "#F9A825" }} />
                 </div>
                 <div>
-                  <h3 
+                  <h3
                     className="font-semibold text-lg mb-2"
-                    style={{ 
-                      fontFamily: 'Lato, sans-serif',
-                      color: '#FFFFFF'
+                    style={{
+                      fontFamily: "Lato, sans-serif",
+                      color: "#FFFFFF",
                     }}
                   >
                     {address.title}
                   </h3>
-                  <p 
+                  <p
                     className="leading-relaxed"
-                    style={{ 
-                      fontFamily: 'Lato, sans-serif',
-                      color: 'rgba(255, 255, 255, 0.9)'
+                    style={{
+                      fontFamily: "Lato, sans-serif",
+                      color: "rgba(255, 255, 255, 0.9)",
                     }}
                   >
-                    {address.line1}<br />
+                    {address.line1}
+                    <br />
                     {address.line2}
                   </p>
                 </div>
@@ -197,21 +203,21 @@ const ContactDetailsSection = ({ className = "", animationDelay = 0.2 }) => {
                 className="flex items-start space-x-4 group"
                 variants={itemVariants}
               >
-                <div 
+                <div
                   className="flex-shrink-0 p-3 rounded-lg transition-all duration-300"
-                  style={{ 
-                    backgroundColor: 'rgba(249, 168, 37, 0.1)',
-                    border: '1px solid rgba(249, 168, 37, 0.3)'
+                  style={{
+                    backgroundColor: "rgba(249, 168, 37, 0.1)",
+                    border: "1px solid rgba(249, 168, 37, 0.3)",
                   }}
                 >
-                  <Phone className="w-6 h-6" style={{ color: '#F9A825' }} />
+                  <Phone className="w-6 h-6" style={{ color: "#F9A825" }} />
                 </div>
                 <div>
-                  <h3 
+                  <h3
                     className="font-semibold text-lg mb-2"
-                    style={{ 
-                      fontFamily: 'Lato, sans-serif',
-                      color: '#FFFFFF'
+                    style={{
+                      fontFamily: "Lato, sans-serif",
+                      color: "#FFFFFF",
                     }}
                   >
                     {phones.title}
@@ -222,11 +228,11 @@ const ContactDetailsSection = ({ className = "", animationDelay = 0.2 }) => {
                         key={index}
                         onClick={() => handlePhoneClick(phone)}
                         className="block transition-all duration-300 cursor-pointer hover:scale-105"
-                        style={{ 
-                          fontFamily: 'Lato, sans-serif',
-                          color: 'rgba(255, 255, 255, 0.9)'
+                        style={{
+                          fontFamily: "Lato, sans-serif",
+                          color: "rgba(255, 255, 255, 0.9)",
                         }}
-                        whileHover={{ color: '#F9A825' }}
+                        whileHover={{ color: "#F9A825" }}
                         aria-label={`Call +91-${phone}`}
                       >
                         +91-{phone}
@@ -241,21 +247,21 @@ const ContactDetailsSection = ({ className = "", animationDelay = 0.2 }) => {
                 className="flex items-start space-x-4 group"
                 variants={itemVariants}
               >
-                <div 
+                <div
                   className="flex-shrink-0 p-3 rounded-lg transition-all duration-300"
-                  style={{ 
-                    backgroundColor: 'rgba(249, 168, 37, 0.1)',
-                    border: '1px solid rgba(249, 168, 37, 0.3)'
+                  style={{
+                    backgroundColor: "rgba(249, 168, 37, 0.1)",
+                    border: "1px solid rgba(249, 168, 37, 0.3)",
                   }}
                 >
-                  <Mail className="w-6 h-6" style={{ color: '#F9A825' }} />
+                  <Mail className="w-6 h-6" style={{ color: "#F9A825" }} />
                 </div>
                 <div>
-                  <h3 
+                  <h3
                     className="font-semibold text-lg mb-2"
-                    style={{ 
-                      fontFamily: 'Lato, sans-serif',
-                      color: '#FFFFFF'
+                    style={{
+                      fontFamily: "Lato, sans-serif",
+                      color: "#FFFFFF",
                     }}
                   >
                     {email.title}
@@ -263,11 +269,11 @@ const ContactDetailsSection = ({ className = "", animationDelay = 0.2 }) => {
                   <motion.button
                     onClick={handleEmailClick}
                     className="transition-all duration-300 cursor-pointer hover:scale-105"
-                    style={{ 
-                      fontFamily: 'Lato, sans-serif',
-                      color: 'rgba(255, 255, 255, 0.9)'
+                    style={{
+                      fontFamily: "Lato, sans-serif",
+                      color: "rgba(255, 255, 255, 0.9)",
                     }}
-                    whileHover={{ color: '#F9A825' }}
+                    whileHover={{ color: "#F9A825" }}
                     aria-label={`Send email to ${email.address}`}
                   >
                     {email.address}
@@ -280,38 +286,38 @@ const ContactDetailsSection = ({ className = "", animationDelay = 0.2 }) => {
                 className="flex items-start space-x-4 group"
                 variants={itemVariants}
               >
-                <div 
+                <div
                   className="flex-shrink-0 p-3 rounded-lg transition-all duration-300"
-                  style={{ 
-                    backgroundColor: 'rgba(249, 168, 37, 0.1)',
-                    border: '1px solid rgba(249, 168, 37, 0.3)'
+                  style={{
+                    backgroundColor: "rgba(249, 168, 37, 0.1)",
+                    border: "1px solid rgba(249, 168, 37, 0.3)",
                   }}
                 >
-                  <Clock className="w-6 h-6" style={{ color: '#F9A825' }} />
+                  <Clock className="w-6 h-6" style={{ color: "#F9A825" }} />
                 </div>
                 <div>
-                  <h3 
+                  <h3
                     className="font-semibold text-lg mb-2"
-                    style={{ 
-                      fontFamily: 'Lato, sans-serif',
-                      color: '#FFFFFF'
+                    style={{
+                      fontFamily: "Lato, sans-serif",
+                      color: "#FFFFFF",
                     }}
                   >
                     {hours.title}
                   </h3>
                   <div className="space-y-1">
-                    <p 
-                      style={{ 
-                        fontFamily: 'Lato, sans-serif',
-                        color: 'rgba(255, 255, 255, 0.9)'
+                    <p
+                      style={{
+                        fontFamily: "Lato, sans-serif",
+                        color: "rgba(255, 255, 255, 0.9)",
                       }}
                     >
                       {hours.weekdays}
                     </p>
-                    <p 
-                      style={{ 
-                        fontFamily: 'Lato, sans-serif',
-                        color: 'rgba(255, 255, 255, 0.9)'
+                    <p
+                      style={{
+                        fontFamily: "Lato, sans-serif",
+                        color: "rgba(255, 255, 255, 0.9)",
                       }}
                     >
                       {hours.sunday}
@@ -322,16 +328,13 @@ const ContactDetailsSection = ({ className = "", animationDelay = 0.2 }) => {
             </motion.div>
 
             {/* Right Column - Interactive Map */}
-            <motion.div
-              className="lg:pl-8"
-              variants={rightColumnVariants}
-            >
+            <motion.div className="lg:pl-8" variants={rightColumnVariants}>
               <motion.div variants={itemVariants}>
-                <h2 
+                <h2
                   className="font-semibold text-3xl lg:text-4xl mb-8"
-                  style={{ 
-                    fontFamily: 'Poppins, sans-serif',
-                    color: '#FFFFFF'
+                  style={{
+                    fontFamily: "Poppins, sans-serif",
+                    color: "#FFFFFF",
                   }}
                 >
                   {mapTitle}
@@ -344,11 +347,11 @@ const ContactDetailsSection = ({ className = "", animationDelay = 0.2 }) => {
                 whileHover={{ scale: 1.02 }}
                 transition={{ duration: 0.3 }}
               >
-                <div 
+                <div
                   className="relative w-full h-0 pb-[75%] sm:pb-[60%] lg:pb-[75%] overflow-hidden"
-                  style={{ 
-                    backgroundColor: '#F8F9FA',
-                    borderRadius: '12px'
+                  style={{
+                    backgroundColor: "#F8F9FA",
+                    borderRadius: "12px",
                   }}
                 >
                   <iframe
@@ -359,7 +362,7 @@ const ContactDetailsSection = ({ className = "", animationDelay = 0.2 }) => {
                     referrerPolicy="no-referrer-when-downgrade"
                     title="AK Electricals Location Map"
                     aria-label="Google Maps showing AK Electricals location in Sector 82 JLPL, Mohali"
-                    style={{ borderRadius: '12px' }}
+                    style={{ borderRadius: "12px" }}
                   />
                 </div>
               </motion.div>
@@ -368,9 +371,9 @@ const ContactDetailsSection = ({ className = "", animationDelay = 0.2 }) => {
               <motion.p
                 className="mt-6 text-sm leading-relaxed"
                 variants={itemVariants}
-                style={{ 
-                  fontFamily: 'Lato, sans-serif',
-                  color: 'rgba(255, 255, 255, 0.7)'
+                style={{
+                  fontFamily: "Lato, sans-serif",
+                  color: "rgba(255, 255, 255, 0.7)",
                 }}
               >
                 {mapDescription}

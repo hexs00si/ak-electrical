@@ -1,42 +1,11 @@
 "use client";
+import { homeSectionsData } from "@/data/homeSections";
 import { AnimatePresence, motion } from "motion/react";
 import { useState } from "react";
 
 const HomeFAQ = () => {
   const [activeIndex, setActiveIndex] = useState(0);
-
-  const faqData = [
-    {
-      title: "What electrical services do you offer?",
-      description:
-        "We provide comprehensive electrical services including residential wiring, commercial installations, smart home automation, lighting design, electrical repairs, and emergency services. Our certified electricians handle everything from simple outlet installations to complex industrial electrical systems.",
-    },
-    {
-      title: "Are your electricians licensed and insured?",
-      description:
-        "Yes, all our electricians are fully licensed, bonded, and insured. We maintain current certifications and stay updated with the latest electrical codes and safety standards. Our work comes with comprehensive warranty coverage for your peace of mind.",
-    },
-    {
-      title: "Do you provide emergency electrical services?",
-      description:
-        "Absolutely. We offer 24/7 emergency electrical services for urgent situations like power outages, electrical fires, or dangerous electrical issues. Our emergency response team is available around the clock to ensure your safety and restore your electrical systems quickly.",
-    },
-    {
-      title: "How do you determine pricing for electrical work?",
-      description:
-        "Our pricing is transparent and competitive. We provide detailed estimates based on the scope of work, materials needed, labor requirements, and project complexity. We offer free consultations and written quotes with no hidden fees, so you know exactly what to expect.",
-    },
-    {
-      title: "What smart home solutions do you install?",
-      description:
-        "We specialize in smart home automation including smart switches, dimmers, thermostats, security systems, lighting control, and whole-home automation systems. We work with leading brands to create integrated solutions that enhance your comfort and energy efficiency.",
-    },
-    {
-      title: "How long does typical electrical work take?",
-      description:
-        "Project timelines vary depending on complexity. Simple repairs or installations may take a few hours, while complete rewiring or smart home installations can take several days. We provide realistic timelines during consultation and keep you informed throughout the project.",
-    },
-  ];
+  const { header, items: faqData } = homeSectionsData.faq;
 
   const handleClick = (index) => {
     setActiveIndex(activeIndex === index ? null : index);
@@ -53,11 +22,11 @@ const HomeFAQ = () => {
           className="text-center mb-20"
         >
           <h2 className="text-4xl md:text-5xl font-light text-white mb-6 leading-tight">
-            Frequently Asked Questions
+            {header.title}
           </h2>
           <div className="w-24 h-0.5 bg-gradient-to-r from-transparent via-blue-500 to-transparent mx-auto mb-8" />
           <p className="text-xl text-gray-400 max-w-3xl mx-auto font-light">
-            Get answers to common questions about our electrical services
+            {header.subtitle}
           </p>
         </motion.div>
 

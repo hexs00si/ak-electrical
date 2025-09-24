@@ -3,7 +3,7 @@ import HeroCarousel from "@/components/sections/home/HeroCarousel";
 import HomeAboutUs from "@/components/sections/home/HomeAboutUs";
 import HomeContactUs from "@/components/sections/home/HomeContactUs";
 import HomeFAQ from "@/components/sections/home/HomeFAQ";
-import HomeProducts from "@/components/sections/home/HomeProducts";
+import HomeProducts from "@/components/sections/home/HomeOurProducts";
 import HomeTestimonials from "@/components/sections/home/HomeTestimonials";
 
 const page = () => {

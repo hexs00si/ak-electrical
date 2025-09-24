@@ -1,7 +1,9 @@
 "use client";
+import { homeSectionsData } from "@/data/homeSections";
 import { motion } from "motion/react";
 
 const HomeAboutUs = () => {
+  const { header, story, founderInfo, coreValues } = homeSectionsData.aboutUs;
   return (
     <section className="py-32 bg-gray-900 relative overflow-hidden">
       {/* Background Elements */}
@@ -17,11 +19,11 @@ const HomeAboutUs = () => {
           className="text-center mb-20"
         >
           <h2 className="text-4xl md:text-6xl font-light text-white mb-6 leading-tight">
-            Excellence in Every Connection
+            {header.title}
           </h2>
           <div className="w-24 h-0.5 bg-gradient-to-r from-transparent via-blue-500 to-transparent mx-auto mb-8" />
           <p className="text-xl md:text-2xl text-blue-400 font-light">
-            Powering homes and businesses with precision and care
+            {header.subtitle}
           </p>
         </motion.div>
 
@@ -53,24 +55,19 @@ const HomeAboutUs = () => {
           >
             <div>
               <h3 className="text-3xl md:text-4xl font-light text-white mb-6 leading-tight">
-                Our Story
+                {story.title}
               </h3>
               <p className="text-xl text-gray-300 leading-relaxed font-light mb-6">
-                For over two decades, AK Electricals has been at the forefront
-                of electrical innovation. What started as a vision to bring
-                premium electrical solutions to every space has grown into a
-                trusted name synonymous with quality and reliability.
+                {story.paragraphs[0]}
               </p>
               <p className="text-xl text-gray-300 leading-relaxed font-light">
-                Today, we continue to push boundaries, embracing smart
-                technologies and sustainable solutions while maintaining the
-                personal touch that sets us apart.
+                {story.paragraphs[1]}
               </p>
             </div>
 
             <div className="pt-4">
               <p className="text-blue-400 font-medium text-lg">
-                — Amit Goyal, Founder & CEO
+                — {founderInfo.name}, {founderInfo.title}
               </p>
             </div>
           </motion.div>
@@ -90,26 +87,7 @@ const HomeAboutUs = () => {
           </motion.div>
 
           <div className="grid md:grid-cols-3 gap-8">
-            {[
-              {
-                title: "Excellence",
-                description:
-                  "Uncompromising commitment to quality in every project we undertake.",
-                icon: "⚡",
-              },
-              {
-                title: "Innovation",
-                description:
-                  "Embracing cutting-edge technology to deliver future-ready solutions.",
-                icon: "💡",
-              },
-              {
-                title: "Trust",
-                description:
-                  "Building lasting relationships through transparency and reliability.",
-                icon: "🤝",
-              },
-            ].map((value, index) => (
+            {coreValues.map((value, index) => (
               <motion.div
                 key={value.title}
                 initial={{ opacity: 0, y: 30 }}
