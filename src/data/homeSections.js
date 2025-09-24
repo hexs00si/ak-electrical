@@ -4,26 +4,26 @@ export const homeSectionsData = {
     slides: [
       {
         id: "power",
-        title: "Power Solutions",
-        desc: "Premium electrical installations for modern spaces",
+        title: "Powering Tomorrow's Spaces",
+        desc: "Explore cutting-edge electricals that combine high performance with sophisticated design",
         img: "https://images.unsplash.com/photo-1621905251918-48416bd8575a?w=1900&h=1080&fit=crop",
       },
       {
         id: "lighting",
-        title: "Smart Lighting",
-        desc: "Intelligent lighting systems that adapt to your lifestyle",
+        title: "Your Dream Home, Perfectly Powered",
+        desc: "We provide the essential electricals and expert guidance to bring your vision to life, safely and stylishly",
         img: "https://images.unsplash.com/photo-1524484485831-a92ffc0de03f?w=1900&h=1080&fit=crop",
       },
       {
-        id: "automation",
-        title: "Home Automation",
-        desc: "Complete smart home solutions for ultimate convenience",
+        id: "quality",
+        title: "Uncompromising Quality, From Switch to Service",
+        desc: "At AK Electricals, we're committed to providing superior products and unparalleled customer support",
         img: "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=1900&h=1080&fit=crop",
       },
       {
-        id: "commercial",
-        title: "Commercial Systems",
-        desc: "Professional electrical solutions for businesses",
+        id: "electircal fittings",
+        title: "The Signature of a Finer Space",
+        desc: "Discover exceptional electrical fittings that blend flawless function with breathtaking design",
         img: "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=1900&h=1080&fit=crop",
       },
     ],
@@ -79,45 +79,45 @@ export const homeSectionsData = {
       {
         id: 1,
         title: "Appliances",
-        description: "Premium electrical appliances",
-        image:
-          "https://images.unsplash.com/photo-1621905251918-48416bd8575a?w=600&h=400&fit=crop",
+        description:
+          "Engineered for comfort, designed for style. Discover fans and geysers that enhance your daily life.",
+        image: "/assets/hero/5.png",
         comingSoon: false,
         href: "/products/appliances",
       },
       {
         id: 2,
         title: "Decorative Lighting",
-        description: "Designer lighting solutions",
-        image:
-          "https://images.unsplash.com/photo-1558002038-1055c1eb5cd1?w=600&h=400&fit=crop",
+        description:
+          "Transform your space with statement pieces that are both art and illumination.",
+        image: "/assets/hero/6.png",
         comingSoon: false,
         href: "/products/decorative-lighting",
       },
       {
         id: 3,
         title: "Lighting",
-        description: "Complete lighting systems",
-        image:
-          "https://images.unsplash.com/photo-1524484485831-a92ffc0de03f?w=600&h=400&fit=crop",
+        description:
+          "Brighten every corner with our range of efficient and versatile lighting solutions.",
+        image: "/assets/hero/7.png",
         comingSoon: false,
         href: "/products/lighting",
       },
       {
         id: 4,
         title: "Switches",
-        description: "Premium switch solutions",
-        image:
-          "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600&h=400&fit=crop",
+        description:
+          "The perfect finishing touch. Experience the blend of intuitive control and sophisticated design.",
+        image: "/assets/hero/8.png",
         comingSoon: false,
         href: "/products/switches",
       },
       {
         id: 5,
         title: "Wires And Cables",
-        description: "Professional grade wiring",
-        image:
-          "https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?w=600&h=400&fit=crop",
+        description:
+          "The unseen foundation of a safe home. Power everything with our reliable, certified wiring.",
+        image: "assets/hero/9.png",
         comingSoon: false,
         href: "/products/wires",
       },
@@ -145,9 +145,9 @@ export const homeSectionsData = {
       {
         icon: "Phone",
         title: "Call Us",
-        subtitle: "7AM to 8PM Available",
-        value: "+91 9872993398",
-        href: "tel:+15551234567",
+        subtitle: "We're here to help",
+        value: "98729 93398, 83073 08139",
+        href: "tel:+919872993398",
       },
       {
         icon: "Mail",
@@ -159,14 +159,15 @@ export const homeSectionsData = {
       {
         icon: "MapPin",
         title: "Visit Us",
-        subtitle: "Service Coverage Area",
-        value: "Greater Metro Area",
+        subtitle: "Our Showroom Location",
+        value: "SCO-5, Sector 82, JLPL, Mohali, Punjab 160062",
+        href: "https://www.google.com/maps/search/?api=1&query=AK+Electricals+SCO-5+Sector+82+JLPL+Mohali",
       },
       {
         icon: "Clock",
         title: "Work Hours",
-        subtitle: "Monday - Saturday",
-        value: "7:00 AM - 8:00 PM",
+        subtitle: "Open 7 Days",
+        value: "Mon-Sat: 9am - 8pm | Sun: 9am - 1:30pm",
       },
     ],
   },
@@ -180,48 +181,48 @@ export const homeSectionsData = {
     },
     items: [
       {
-        name: "Sarah Johnson",
-        position: "Homeowner",
-        image:
-          "https://images.unsplash.com/photo-1494790108755-2616b612b786?w=80&h=80&fit=crop&crop=face",
-        content:
-          "AK Electricals transformed our home with their smart lighting solutions. The team was professional, efficient, and the results exceeded our expectations.",
-        rating: 5,
-      },
-      {
-        name: "Michael Chen",
-        position: "Business Owner",
-        image:
-          "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=80&h=80&fit=crop&crop=face",
-        content:
-          "Outstanding commercial electrical work. They completed our office renovation on time and within budget. Highly recommend their services.",
-        rating: 5,
-      },
-      {
-        name: "Emma Davis",
-        position: "Interior Designer",
-        image:
-          "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=80&h=80&fit=crop&crop=face",
-        content:
-          "Working with AK Electricals on multiple projects has been a pleasure. Their attention to detail and quality craftsmanship is unmatched.",
-        rating: 5,
-      },
-      {
-        name: "David Wilson",
-        position: "Property Manager",
+        name: "Abhijot Singh",
+        position: "Local Guide",
         image:
           "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=80&h=80&fit=crop&crop=face",
         content:
-          "Reliable, professional, and always available for emergencies. AK Electricals is our go-to electrical contractor for all properties.",
+          "AK Electricals has a fantastic business model with great attention to detail. Their product availability is excellent, and they truly prioritize their customers. The entire team is dedicated and prompt—a very professional experience.",
         rating: 5,
       },
       {
-        name: "Lisa Thompson",
+        name: "Jeet Singh",
         position: "Homeowner",
+        image:
+          "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=80&h=80&fit=crop&crop=face",
+        content:
+          "Excellent customer service and a very wide range of products, including Goldmedal switches and Atomberg BLDC fans. I would highly recommend this place to anyone planning for their new home.",
+        rating: 5,
+      },
+      {
+        name: "Jaspreet Singh",
+        position: "Customer from Kharar",
+        image:
+          "https://images.unsplash.com/photo-1494790108755-2616b612b786?w=80&h=80&fit=crop&crop=face",
+        content:
+          "Ashu and Amit are doing a great job, offering genuine prices on all their products in the Tricity. I am very satisfied with their service and highly recommend them for any electronics needs.",
+        rating: 5,
+      },
+      {
+        name: "Priya Sharma",
+        position: "Interior Decorator",
         image:
           "https://images.unsplash.com/photo-1544725176-7c40e5a71c5e?w=80&h=80&fit=crop&crop=face",
         content:
-          "The smart home automation they installed has completely changed how we live. Excellent service from start to finish.",
+          "I frequently collaborate with AK Electricals for my design projects. Their product knowledge is extensive, and their ability to source exactly what's needed, even for bespoke installations, is invaluable. A reliable partner.",
+        rating: 5,
+      },
+      {
+        name: "Rahul Kumar",
+        position: "Small Business Owner",
+        image:
+          "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=80&h=80&fit=crop&crop=face",
+        content:
+          "For quality electrical supplies for my shop, AK Electricals is my first choice. They always provide durable products and practical advice. Fantastic service and always a pleasant experience.",
         rating: 5,
       },
     ],

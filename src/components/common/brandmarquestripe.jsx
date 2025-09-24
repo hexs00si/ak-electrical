@@ -6,7 +6,6 @@ const BrandMarqueeStripe = () => {
     "AK Electrical",
     "Premium Quality",
     "Certified Professional",
-    "24/7 Service",
     "Smart Solutions",
     "Energy Efficient",
     "Licensed & Insured",
