@@ -1,1 +1,10 @@
 @import "tailwindcss";
+
+:root {
+  /* AK Electrical Color Palette */
+  --ak-blue: #1D3A6D;
+  --ak-yellow: #FBC02D;
+  --ak-white: #F8F9FA;
+  --ak-gray: #6C757D;
+  --ak-dark: #343A40;
+}

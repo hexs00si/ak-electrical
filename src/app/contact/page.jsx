@@ -1,4 +1,4 @@
-import { LampEffect } from './lampeffect';
+import { LampEffect } from '../../components/sections/home/lampeffect';
 import { contactData } from '../../data/contact';
 
 export default function Contact() {
