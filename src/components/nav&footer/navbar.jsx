@@ -84,7 +84,7 @@ const Navbar = () => {
 
   return (
     <nav
-      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-500 ease-in-out transform ${
+      className={`fixed top-0 left-0 right-0 lg:left-30 lg:right-30 z-50 transition-all duration-500 ease-in-out transform ${
         isVisible ? "translate-y-0" : "-translate-y-full"
       }`}
     >
@@ -115,7 +115,7 @@ const Navbar = () => {
 
               {/* Desktop Navigation */}
               <div className="hidden md:block">
-                <div className="flex items-center space-x-1 lg:space-x-2">
+                <div className="flex items-center">
                   {navItems.map((item, index) => (
                     <div key={item.name} className="relative group">
                       {item.hasDropdown ? (

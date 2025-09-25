@@ -21,10 +21,6 @@ export const navbarData = {
       name: "About",
       href: "/about",
     },
-    {
-      name: "Contact",
-      href: "/contact",
-    },
   ],
 
   // Product Categories for Dropdown
@@ -67,7 +63,7 @@ export const navbarData = {
 
   // CTA Button
   cta: {
-    text: "Get Quote",
+    text: "Contact",
     href: "/contact",
   },
 

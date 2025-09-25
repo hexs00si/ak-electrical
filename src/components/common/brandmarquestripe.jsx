@@ -3,13 +3,14 @@ import { motion } from "motion/react";
 
 const BrandMarqueeStripe = () => {
   const trustedBrands = [
-    "AK Electrical",
-    "Premium Quality",
-    "Certified Professional",
-    "Smart Solutions",
-    "Energy Efficient",
-    "Licensed & Insured",
-    "Customer First",
+    "LEDLum",
+    "Schneider",
+    "Goldmedal",
+    "Volaris",
+    "Atomberg",
+    "AO Smith",
+    "RR Kabel",
+    "KEI",
   ];
 
   const LightningIcon = () => (

@@ -2,9 +2,10 @@ import BrandMarqueStripe from "@/components/common/brandmarquestripe";
 import HeroCarousel from "@/components/sections/home/HeroCarousel";
 import HomeAboutUs from "@/components/sections/home/HomeAboutUs";
 import HomeContactUs from "@/components/sections/home/HomeContactUs";
-import HomeFAQ from "@/components/sections/home/HomeFAQ";
 import HomeProducts from "@/components/sections/home/HomeOurProducts";
 import HomeTestimonials from "@/components/sections/home/HomeTestimonials";
+import HomeWhoWeServe from "@/components/sections/home/HomeWhoWeServe";
+import HomeWhyChooseUs from "@/components/sections/home/HomeWhyChooseUs";
 
 const page = () => {
   return (
@@ -13,8 +14,9 @@ const page = () => {
       <BrandMarqueStripe />
       <HomeAboutUs />
       <HomeProducts />
+      <HomeWhyChooseUs />
+      <HomeWhoWeServe />
       <HomeTestimonials />
-      <HomeFAQ />
       <HomeContactUs />
     </main>
   );

@@ -70,20 +70,13 @@ const HomeTestimonials = () => {
                 "{testimonials[currentTestimonial].content}"
               </blockquote>
 
-              <div className="flex items-center justify-center gap-4">
-                <img
-                  src={testimonials[currentTestimonial].image}
-                  alt={testimonials[currentTestimonial].name}
-                  className="w-16 h-16 rounded-full border-2 border-gray-600"
-                />
-                <div className="text-left">
-                  <p className="text-white font-medium">
-                    {testimonials[currentTestimonial].name}
-                  </p>
-                  <p className="text-gray-400 text-sm">
-                    {testimonials[currentTestimonial].position}
-                  </p>
-                </div>
+              <div className="text-center">
+                <p className="text-white font-medium text-lg mb-1">
+                  {testimonials[currentTestimonial].name}
+                </p>
+                <p className="text-gray-400">
+                  {testimonials[currentTestimonial].position}
+                </p>
               </div>
             </div>
           </motion.div>
@@ -119,20 +112,11 @@ const HomeTestimonials = () => {
               }`}
               onClick={() => setCurrentTestimonial(index)}
             >
-              <div className="flex items-center gap-3 mb-4">
-                <img
-                  src={testimonial.image}
-                  alt={testimonial.name}
-                  className="w-12 h-12 rounded-full"
-                />
-                <div>
-                  <p className="text-white font-medium text-sm">
-                    {testimonial.name}
-                  </p>
-                  <p className="text-gray-400 text-xs">
-                    {testimonial.position}
-                  </p>
-                </div>
+              <div className="mb-4">
+                <p className="text-white font-medium text-sm mb-1">
+                  {testimonial.name}
+                </p>
+                <p className="text-gray-400 text-xs">{testimonial.position}</p>
               </div>
 
               <div className="flex gap-1 mb-3">
