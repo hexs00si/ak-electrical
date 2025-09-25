@@ -1,6 +1,5 @@
 "use client";
 import { contactData } from "@/data/contact";
-import { MapPin } from "lucide-react";
 import { AnimatePresence, motion } from "motion/react";
 import { useState } from "react";
 
@@ -111,16 +110,16 @@ const ContactPage = () => {
                 </div>
 
                 {/* Map Placeholder */}
-                <div className="w-full h-80 bg-gray-800/50 rounded-2xl border border-gray-700/30 flex items-center justify-center">
-                  <div className="text-center">
-                    <MapPin className="w-12 h-12 text-blue-400 mx-auto mb-4" />
-                    <p className="text-white font-light">
-                      {map.placeholderText.main}
-                    </p>
-                    <p className="text-gray-400 text-sm font-light">
-                      {map.placeholderText.sub}
-                    </p>
-                  </div>
+                <div className="w-full h-80 rounded-2xl border border-gray-700/30 overflow-hidden">
+                  <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3430.534691234567!2d76.74891731512345!3d30.70123459876543!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390fef5b5b5b5b5b%3A0x5b5b5b5b5b5b5b5b!2sSector%2082%2C%20Mohali%2C%20Punjab%20160062!5e0!3m2!1sen!2sin!4v1234567890123!5m2!1sen!2sin"
+                    width="100%"
+                    height="100%"
+                    allowFullScreen
+                    loading="lazy"
+                    referrerPolicy="no-referrer-when-downgrade"
+                    title="AK Electricals Location - SCO-5, Sector 82 JLPL, Punjab 160062"
+                  />
                 </div>
               </div>
             </motion.div>
