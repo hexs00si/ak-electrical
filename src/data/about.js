@@ -19,7 +19,7 @@ export const aboutData = {
       title: "Founder, AK Electricals",
     },
     image:
-      "/assets/MD2.png",
+      "/assets/MD.png",
     profileImage:
       "/assets/MD.png",
     badge: {
