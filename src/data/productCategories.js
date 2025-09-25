@@ -6,17 +6,17 @@ export const productCategories = {
     slug: "appliances",
     heroImages: [
       {
-        url: "https://images.unsplash.com/photo-1621905251918-48416bd8575a?q=80&w=1600&auto=format&fit=crop",
+        url: "/assets/fans/5.png",
         alt: "Modern ceiling fan in elegant room",
         title: "Premium Ceiling Fans",
       },
       {
-        url: "https://images.unsplash.com/photo-1581094794329-c8112a89af12?q=80&w=1600&auto=format&fit=crop",
+        url: "/assets/fans/4.png",
         alt: "Modern water heater installation",
         title: "Instant Water Heaters",
       },
       {
-        url: "https://images.unsplash.com/photo-1617806118233-18e1de247200?q=80&w=1600&auto=format&fit=crop",
+        url: "/assets/water heater/2.png",
         alt: "Energy efficient appliances",
         title: "Energy Efficient Solutions",
       },
@@ -28,7 +28,7 @@ export const productCategories = {
         description:
           "Keep your space cool and comfortable with our collection of stylish and energy-efficient fans.",
         image:
-          "https://images.unsplash.com/photo-1621905251918-48416bd8575a?q=80&w=800&auto=format&fit=crop",
+          "/assets/fans/4.png",
         link: "/products/fans",
       },
       {
@@ -37,7 +37,7 @@ export const productCategories = {
         description:
           "Enjoy instant hot water with our selection of safe, reliable, and high-capacity geysers.",
         image:
-          "https://images.unsplash.com/photo-1581094794329-c8112a89af12?q=80&w=800&auto=format&fit=crop",
+          "/assets/water heater/1.png",
         link: "/products/geysers",
       },
     ],
@@ -55,57 +55,69 @@ export const productCategories = {
     slug: "lighting",
     heroImages: [
       {
-        url: "https://images.unsplash.com/photo-1565814329452-e1efa11c5b89?q=80&w=1600&auto=format&fit=crop",
-        alt: "Modern pendant lighting in dining room",
-        title: "Designer Pendant Lights",
+        url: "/assets/lights/5.png", // Use prompt below
+        alt: "Modern crystal chandelier in luxury dining room",
+        title: "Designer Chandeliers",
       },
       {
-        url: "https://images.unsplash.com/photo-1558002038-1055c1eb5cd1?q=80&w=1600&auto=format&fit=crop",
-        alt: "LED chandelier in luxury setting",
-        title: "Luxury Chandeliers",
+        url: "/assets/lights/6.png", // Use prompt below
+        alt: "Contemporary pendant lights over kitchen island",
+        title: "Pendant Lighting",
       },
       {
-        url: "https://images.unsplash.com/photo-1524484485831-a92ffc0de03f?q=80&w=1600&auto=format&fit=crop",
-        alt: "Ambient lighting in modern home",
-        title: "Ambient Lighting",
+        url: "/assets/lights/7.png", // Use prompt below
+        alt: "LED panel ceiling lights in modern office",
+        title: "LED Panel Systems",
       },
     ],
     categories: [
       {
         id: "chandeliers",
-        title: "Chandeliers",
+        title: "Crystal Chandeliers",
         description:
-          "Elegant statement pieces that define luxury and sophistication in any space.",
-        image:
-          "https://images.unsplash.com/photo-1558002038-1055c1eb5cd1?q=80&w=800&auto=format&fit=crop",
-        brand: "Premium Collection",
+          "Luxurious crystal and glass chandeliers that create stunning focal points and ambient lighting.",
+        image: "/assets/lights/8.png", // Use prompt below
+        brand: "Luxury Collection",
       },
       {
         id: "pendant-lights",
         title: "Pendant Lights",
         description:
-          "Modern suspended lighting perfect for kitchens, dining areas, and workspaces.",
-        image:
-          "https://images.unsplash.com/photo-1565814329452-e1efa11c5b89?q=80&w=800&auto=format&fit=crop",
-        brand: "Contemporary Series",
+          "Stylish hanging fixtures perfect for dining rooms, kitchen islands, and contemporary spaces.",
+        image: "/assets/lights/9.png", // Use prompt below
+        brand: "Modern Series",
       },
       {
         id: "led-panels",
-        title: "LED Panels",
+        title: "LED Panel Lights",
         description:
-          "Sleek, energy-efficient panels providing uniform light distribution.",
-        image:
-          "https://images.unsplash.com/photo-1524484485831-a92ffc0de03f?q=80&w=800&auto=format&fit=crop",
-        brand: "Eco-Smart",
+          "Ultra-slim, energy-efficient LED panels providing bright, uniform illumination.",
+        image: "/assets/lights/10.png", // Use prompt below
+        brand: "Smart Lighting",
       },
       {
         id: "wall-lights",
-        title: "Wall Lights",
+        title: "Decorative Wall Lights",
         description:
-          "Decorative wall-mounted fixtures adding ambiance and style.",
-        image:
-          "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=800&auto=format&fit=crop",
-        brand: "Designer Choice",
+          "Elegant wall-mounted fixtures that enhance ambiance and architectural features.",
+        image: "/assets/lights/11.png", // Use prompt below
+        brand: "Accent Collection",
+      },
+      {
+        id: "ceiling-lights",
+        title: "Ceiling Lights",
+        description:
+          "Flush mount and semi-flush ceiling fixtures for general and task lighting.",
+        image: "/assets/lights/12.png", // Use prompt below
+        brand: "Essential Series",
+      },
+      {
+        id: "track-lights",
+        title: "Track Lighting",
+        description:
+          "Adjustable track systems for flexible, directional lighting solutions.",
+        image: "/assets/lights/13.png", // Use prompt below
+        brand: "Professional Grade",
       },
     ],
     educationalSection: {

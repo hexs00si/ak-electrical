@@ -236,7 +236,7 @@ const CTASection = () => {
               href="tel:+15551234567"
               className="border border-gray-600 hover:border-white text-gray-300 hover:text-white font-medium py-6 px-12 rounded-full transition-all duration-500 hover:bg-white/5 hover:shadow-lg"
             >
-              +1 (555) 123-4567
+              Call Us: +91 98729 93398
             </Link>
           </div>
         </motion.div>
