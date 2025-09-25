@@ -23,7 +23,7 @@ export const contactData = {
     {
       icon: Mail,
       title: "Email Us",
-      details: ["info@akelectricals.com"],
+      details: ["info@ak-electricals.com"],
     },
     {
       icon: Clock,

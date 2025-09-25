@@ -19,12 +19,12 @@ export const aboutData = {
       title: "Founder, AK Electricals",
     },
     image:
-      "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=600&h=700&fit=crop",
+      "/assets/MD2.png",
     profileImage:
-      "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=64&h=64&fit=crop&crop=face",
+      "/assets/MD.png",
     badge: {
       label: "Trusted Since",
-      year: "1995",
+      year: "2006",
     },
   },
 

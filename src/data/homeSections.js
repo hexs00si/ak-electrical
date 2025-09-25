@@ -6,25 +6,25 @@ export const homeSectionsData = {
         id: "power",
         title: "Powering Tomorrow's Spaces",
         desc: "Explore cutting-edge electricals that combine high performance with sophisticated design",
-        img: "https://images.unsplash.com/photo-1621905251918-48416bd8575a?w=1900&h=1080&fit=crop",
+        img: "/assets/hero/1.png",
       },
       {
         id: "lighting",
         title: "Your Dream Home, Perfectly Powered",
         desc: "We provide the essential electricals and expert guidance to bring your vision to life, safely and stylishly",
-        img: "https://images.unsplash.com/photo-1524484485831-a92ffc0de03f?w=1900&h=1080&fit=crop",
+        img: "/assets/hero/2.png",
       },
       {
         id: "quality",
         title: "Uncompromising Quality, From Switch to Service",
         desc: "At AK Electricals, we're committed to providing superior products and unparalleled customer support",
-        img: "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=1900&h=1080&fit=crop",
+        img: "/assets/hero/3.png",
       },
       {
         id: "electircal fittings",
         title: "The Signature of a Finer Space",
         desc: "Discover exceptional electrical fittings that blend flawless function with breathtaking design",
-        img: "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=1900&h=1080&fit=crop",
+        img: "/assets/hero/4.png",
       },
     ],
   },
@@ -44,7 +44,7 @@ export const homeSectionsData = {
     },
     founderInfo: {
       name: "Amit Goyal",
-      title: "Founder & CEO",
+      title: "Managing Director",
     },
     coreValues: [
       {
@@ -153,8 +153,8 @@ export const homeSectionsData = {
         icon: "Mail",
         title: "Email Us",
         subtitle: "Quick Response Guaranteed",
-        value: "info@akelectrical.com",
-        href: "mailto:info@akelectrical.com",
+        value: "info@ak-electricals.com",
+        href: "mailto:info@ak-electricals.com",
       },
       {
         icon: "MapPin",

@@ -38,9 +38,9 @@ const HomeAboutUs = () => {
           >
             <div className="relative rounded-3xl overflow-hidden">
               <img
-                src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=600&h=400&fit=crop"
-                alt="Amit Goyal, Founder"
-                className="w-full h-[500px] object-cover"
+                src="/assets/MD.png"
+                alt="Amit Goyal, Managing Director"
+                className="w-full object-cover "
               />
               <div className="absolute inset-0 bg-gradient-to-t from-gray-900/60 via-transparent to-transparent" />
             </div>
