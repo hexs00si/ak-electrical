@@ -7,17 +7,17 @@ export const productCategories = {
     heroImages: [
       {
         url: "/assets/fans/5.png",
-        alt: "Modern ceiling fan in elegant room",
+        alt: "Premium ceiling fans by AK Electricals Mohali - Energy efficient fans for modern homes in Tricity region",
         title: "Premium Ceiling Fans",
       },
       {
         url: "/assets/fans/4.png",
-        alt: "Modern water heater installation",
+        alt: "Instant water heaters and geysers available at AK Electricals Mohali - Energy efficient water heating solutions",
         title: "Instant Water Heaters",
       },
       {
         url: "/assets/water heater/2.png",
-        alt: "Energy efficient appliances",
+        alt: "BEE star rated energy efficient appliances at AK Electricals Mohali - Smart appliances for homes in Punjab",
         title: "Energy Efficient Solutions",
       },
     ],
@@ -54,7 +54,7 @@ export const productCategories = {
     heroImages: [
       {
         url: "/assets/lights/5.png", // Use prompt below
-        alt: "Modern crystal chandelier in luxury dining room",
+        alt: "Designer crystal chandeliers at AK Electricals Mohali - Premium lighting fixtures for luxury homes in Tricity",
         title: "Designer Chandeliers",
       },
       {
@@ -200,7 +200,7 @@ export const productCategories = {
     heroImages: [
       {
         url: "/assets/switches/h1.png", // Use prompt below
-        alt: "Modern touch panel smart switches on contemporary wall",
+        alt: "Smart touch panel switches by AK Electricals Mohali - Modern electrical controls for homes in Punjab",
         title: "Smart Touch Controls",
       },
       {
