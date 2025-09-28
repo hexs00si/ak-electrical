@@ -114,7 +114,7 @@ const ContactPage = () => {
                   <iframe
                     src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3432.029297343183!2d76.7347425!3d30.661303500000002!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390febfd767d2ba5%3A0x96f6077e2c6e3329!2sA.K%20Electricals!5e0!3m2!1sen!2sin!4v1758788504981!5m2!1sen!2sin"
                     className="w-full h-full"
-                    style={{border: 0}}
+                    style={{ border: 0 }}
                     allowFullScreen=""
                     loading="lazy"
                     referrerPolicy="no-referrer-when-downgrade"
@@ -125,21 +125,40 @@ const ContactPage = () => {
                     className="absolute inset-0 bg-transparent hover:bg-black/10 transition-all duration-300 flex items-center justify-center opacity-0 group-hover:opacity-100"
                     onClick={() => {
                       try {
-                        if (typeof window !== 'undefined') {
-                          const mapsUrl = "https://www.google.com/maps/dir/?api=1&destination=A.K+Electricals,+SCO+-+5,+Sector+82+JLPL,+Punjab+160062";
-                          window.open(mapsUrl, '_blank');
+                        if (typeof window !== "undefined") {
+                          const mapsUrl =
+                            "https://www.google.com/maps/dir/?api=1&destination=A.K+Electricals,+SCO+-+5,+Sector+82+JLPL,+Punjab+160062";
+                          window.open(mapsUrl, "_blank");
                         }
                       } catch (error) {
-                        console.error('Error opening maps:', error);
+                        console.error("Error opening maps:", error);
                       }
                     }}
                   >
                     <div className="bg-white/90 backdrop-blur-sm text-gray-900 px-6 py-3 rounded-full shadow-lg border border-white/20 flex items-center gap-3 transform scale-95 group-hover:scale-100 transition-transform duration-300">
-                      <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-                        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
-                        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+                      <svg
+                        className="w-5 h-5"
+                        fill="none"
+                        stroke="currentColor"
+                        viewBox="0 0 24 24"
+                        xmlns="http://www.w3.org/2000/svg"
+                      >
+                        <path
+                          strokeLinecap="round"
+                          strokeLinejoin="round"
+                          strokeWidth={2}
+                          d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"
+                        />
+                        <path
+                          strokeLinecap="round"
+                          strokeLinejoin="round"
+                          strokeWidth={2}
+                          d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"
+                        />
                       </svg>
-                      <span className="text-sm font-medium">Get Directions</span>
+                      <span className="text-sm font-medium">
+                        Get Directions
+                      </span>
                     </div>
                   </div>
                 </div>

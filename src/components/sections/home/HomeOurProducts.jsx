@@ -118,10 +118,10 @@ const HomeProducts = () => {
           className="text-center"
         >
           <div className="inline-flex items-center gap-6">
-            <button className="bg-white text-black font-medium py-4 px-12 rounded-full transition-all duration-500 hover:bg-gray-100 hover:shadow-2xl hover:shadow-white/10 hover:scale-105">
+            <button className="bg-white text-black font-medium py-4 px-6 lg:px-12 rounded-full transition-all duration-500  hover:bg-gray-100 hover:shadow-2xl  text-xs lg:text-lg  hover:shadow-white/10 hover:scale-105">
               Browse All Products
             </button>
-            <button className="border border-gray-600 hover:border-white text-gray-300 hover:text-white font-medium py-4 px-12 rounded-full transition-all duration-500 hover:bg-white/5">
+            <button className="border border-gray-600 hover:border-white text-gray-300 lg:text-lg text-xs hover:text-white font-medium py-4 px-6 lg:px-12 rounded-full transition-all duration-500 hover:bg-white/5">
               Download Catalog
             </button>
           </div>

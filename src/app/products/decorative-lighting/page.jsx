@@ -1,11 +1,19 @@
-import GenericProductsPage from "@/components/pages/GenericProductsPage";
+import ComingSoon from "@/components/common/ComingSoon";
 
 export default function DecorativeLightingPage() {
-  return <GenericProductsPage categoryKey="decorative-lighting" />;
+  return (
+    <ComingSoon
+      title="Decorative Lighting"
+      subtitle="Beautiful designs coming your way!"
+      description="We're curating an exclusive collection of premium decorative lighting fixtures that will transform your space. Stay tuned for elegant chandeliers, modern pendant lights, and artistic wall sconces."
+      backLink="/products"
+      backText="Back to Products"
+    />
+  );
 }
 
 export const metadata = {
-  title: "Decorative Lighting - AK Electrical",
+  title: "Decorative Lighting - Coming Soon | AK Electrical",
   description:
-    "Explore our designer decorative lighting collection featuring premium fixtures that combine style and functionality.",
+    "Decorative lighting collection coming soon! We're curating premium fixtures including chandeliers, pendant lights, and artistic wall sconces.",
 };

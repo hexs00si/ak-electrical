@@ -1,3 +1,4 @@
+import WhatsAppButton from "@/components/common/WhatsAppButton";
 import Footer from "@/components/nav&footer/footer";
 import Navbar from "@/components/nav&footer/navbar";
 import "./globals.css";
@@ -9,6 +10,7 @@ export default function RootLayout({ children }) {
         <Navbar />
         {children}
         <Footer />
+        <WhatsAppButton />
       </body>
     </html>
   );
