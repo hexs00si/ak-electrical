@@ -1,11 +1,30 @@
 import GenericProductsPage from "@/components/pages/GenericProductsPage";
-
-export default function AppliancesPage() {
-  return <GenericProductsPage categoryKey="appliances" />;
-}
+import { seoMetadata, structuredData } from "@/data/seoMetadata";
 
 export const metadata = {
-  title: "Essential Home Appliances - AK Electrical",
-  description:
-    "Discover our range of high-performance fans and geysers, designed for your comfort and convenience.",
+  title: seoMetadata.products.appliances.title,
+  description: seoMetadata.products.appliances.description,
+  keywords: seoMetadata.products.appliances.keywords,
+  openGraph: {
+    title: seoMetadata.products.appliances.title,
+    description: seoMetadata.products.appliances.description,
+    images: ["/assets/fans/5.png"],
+  },
+  alternates: {
+    canonical: `${seoMetadata.site.url}/products/appliances`,
+  },
 };
+
+export default function AppliancesPage() {
+  return (
+    <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(structuredData.productCategories.appliances),
+        }}
+      />
+      <GenericProductsPage categoryKey="appliances" />
+    </>
+  );
+}

@@ -38,8 +38,8 @@ export const homeSectionsData = {
     story: {
       title: "Our Story",
       paragraphs: [
-        "For over two decades, AK Electricals has been at the forefront of electrical innovation. What started as a vision to bring premium electrical solutions to every space has grown into a trusted name synonymous with quality and reliability.",
-        "Today, we continue to push boundaries, embracing smart technologies and sustainable solutions while maintaining the personal touch that sets us apart.",
+        "For over two decades, AK Electricals has been at the forefront of electrical innovation in Mohali and the Tricity region. What started as a vision to bring premium electrical solutions to every home and business has grown into a trusted name synonymous with quality and reliability across Punjab and Haryana.",
+        "Today, we continue to serve Chandigarh, Mohali, and Panchkula with cutting-edge electrical solutions, embracing smart technologies and sustainable products while maintaining the personal touch that sets us apart in the Tricity market.",
       ],
     },
     founderInfo: {
@@ -139,7 +139,7 @@ export const homeSectionsData = {
     header: {
       title: "Get In Touch",
       subtitle:
-        "Ready to transform your electrical experience? Let's discuss your project and create something extraordinary together",
+        "Ready to transform your electrical experience in Mohali, Chandigarh, or Panchkula? Let's discuss your project and create something extraordinary together",
     },
     contactInfo: [
       {
@@ -266,6 +266,38 @@ export const homeSectionsData = {
           "Project timelines vary depending on complexity. Simple repairs or installations may take a few hours, while complete rewiring or smart home installations can take several days. We provide realistic timelines during consultation and keep you informed throughout the project.",
       },
     ],
+  },
+
+  // Service Areas Section Data
+  serviceAreas: {
+    header: {
+      title: "Serving the Tricity Region",
+      subtitle: "Premium electrical solutions across Punjab and Haryana",
+    },
+    areas: [
+      {
+        name: "Mohali",
+        description: "Our flagship showroom in Sector 82 JLPL serves all of Mohali with premium electrical products and expert consultation.",
+        highlights: ["Main Showroom", "Expert Consultation", "Same-day Delivery"],
+        icon: "MapPin",
+      },
+      {
+        name: "Chandigarh",
+        description: "Serving the beautiful city with quality electrical solutions for homes, offices, and commercial spaces.",
+        highlights: ["Home Delivery", "Installation Support", "Premium Brands"],
+        icon: "Home",
+      },
+      {
+        name: "Panchkula",
+        description: "Trusted electrical supplier for residential and commercial projects across Panchkula and surrounding areas.",
+        highlights: ["Commercial Projects", "Bulk Orders", "Technical Support"],
+        icon: "Building",
+      },
+    ],
+    cta: {
+      text: "Visit Our Showroom",
+      description: "Experience our products firsthand at our Sector 82 location",
+    },
   },
 };
 

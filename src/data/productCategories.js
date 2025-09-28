@@ -7,17 +7,17 @@ export const productCategories = {
     heroImages: [
       {
         url: "/assets/fans/5.png",
-        alt: "Modern ceiling fan in elegant room",
+        alt: "Premium ceiling fans by AK Electricals Mohali - Energy efficient fans for modern homes in Tricity region",
         title: "Premium Ceiling Fans",
       },
       {
         url: "/assets/fans/4.png",
-        alt: "Modern water heater installation",
+        alt: "Instant water heaters and geysers available at AK Electricals Mohali - Energy efficient water heating solutions",
         title: "Instant Water Heaters",
       },
       {
         url: "/assets/water heater/2.png",
-        alt: "Energy efficient appliances",
+        alt: "BEE star rated energy efficient appliances at AK Electricals Mohali - Smart appliances for homes in Punjab",
         title: "Energy Efficient Solutions",
       },
     ],
@@ -27,8 +27,7 @@ export const productCategories = {
         title: "Fans",
         description:
           "Keep your space cool and comfortable with our collection of stylish and energy-efficient fans.",
-        image:
-          "/assets/fans/4.png",
+        image: "/assets/fans/4.png",
         link: "/products/fans",
       },
       {
@@ -36,8 +35,7 @@ export const productCategories = {
         title: "Geysers & Water Heaters",
         description:
           "Enjoy instant hot water with our selection of safe, reliable, and high-capacity geysers.",
-        image:
-          "/assets/water heater/1.png",
+        image: "/assets/water heater/1.png",
         link: "/products/geysers",
       },
     ],
@@ -56,7 +54,7 @@ export const productCategories = {
     heroImages: [
       {
         url: "/assets/lights/5.png", // Use prompt below
-        alt: "Modern crystal chandelier in luxury dining room",
+        alt: "Designer crystal chandeliers at AK Electricals Mohali - Premium lighting fixtures for luxury homes in Tricity",
         title: "Designer Chandeliers",
       },
       {
@@ -201,57 +199,69 @@ export const productCategories = {
     slug: "switches",
     heroImages: [
       {
-        url: "https://images.unsplash.com/photo-1558618047-3c8c76ca7d13?q=80&w=1600&auto=format&fit=crop",
-        alt: "Modern smart switches on wall",
-        title: "Smart Switch Technology",
+        url: "/assets/switches/h1.png", // Use prompt below
+        alt: "Smart touch panel switches by AK Electricals Mohali - Modern electrical controls for homes in Punjab",
+        title: "Smart Touch Controls",
       },
       {
-        url: "https://images.unsplash.com/photo-1586864387967-d02ef85d93e8?q=80&w=1600&auto=format&fit=crop",
-        alt: "Elegant wall socket design",
-        title: "Designer Wall Sockets",
+        url: "/assets/switches/h2.png", // Use prompt below
+        alt: "Premium modular switches and sockets installation",
+        title: "Modular Switch Systems",
       },
       {
-        url: "https://images.unsplash.com/photo-1621839673705-6617adf9e890?q=80&w=1600&auto=format&fit=crop",
-        alt: "Modern electrical installations",
-        title: "Premium Electrical Solutions",
+        url: "/assets/switches/h3.png", // Use prompt below
+        alt: "Designer electrical accessories in luxury home",
+        title: "Designer Electrical Range",
       },
     ],
     categories: [
       {
-        id: "standard-switches",
-        title: "Standard Switches",
+        id: "modular-switches",
+        title: "Modular Switches",
         description:
-          "Classic, reliable switches with superior build quality and elegant design.",
-        image:
-          "https://images.unsplash.com/photo-1558618047-3c8c76ca7d13?q=80&w=800&auto=format&fit=crop",
-        brand: "Classic Series",
+          "Contemporary modular switches with superior build quality and sleek aesthetics for modern homes.",
+        image: "/assets/switches/p1.png", // Use prompt below
+        brand: "Premium Modular",
       },
       {
-        id: "dimmer-switches",
-        title: "Dimmer Switches",
+        id: "dimmer-controls",
+        title: "Dimmer Controls",
         description:
-          "Control your lighting ambiance with smooth dimming functionality.",
-        image:
-          "https://images.unsplash.com/photo-1586864387967-d02ef85d93e8?q=80&w=800&auto=format&fit=crop",
-        brand: "Control Plus",
+          "Smooth dimming switches for perfect lighting control and energy efficiency in any space.",
+        image: "/assets/switches/p2.png", // Use prompt below
+        brand: "Lighting Control",
       },
       {
         id: "smart-switches",
-        title: "Smart Switches",
+        title: "Smart WiFi Switches",
         description:
-          "WiFi-enabled switches with app control and voice assistant compatibility.",
-        image:
-          "https://images.unsplash.com/photo-1621839673705-6617adf9e890?q=80&w=800&auto=format&fit=crop",
-        brand: "Smart Home",
+          "App-controlled switches with voice command compatibility and remote access features.",
+        image: "/assets/switches/p3.png", // Use prompt below
+        brand: "IoT Connected",
       },
       {
-        id: "sockets",
-        title: "Premium Sockets",
+        id: "power-sockets",
+        title: "Power Sockets & Outlets",
         description:
-          "High-quality electrical sockets with child safety and surge protection.",
-        image:
-          "https://images.unsplash.com/photo-1634712282287-14ed57b9cc89?q=80&w=800&auto=format&fit=crop",
-        brand: "Safety First",
+          "High-grade electrical sockets with child safety locks and surge protection technology.",
+        image: "/assets/switches/p4.png", // Use prompt below
+        brand: "SafetyPlus",
+      },
+      {
+        id: "usb-sockets",
+        title: "USB Charging Sockets",
+        description:
+          "Modern sockets with integrated USB ports for convenient device charging.",
+        image: "/assets/switches/p5.png", // Use prompt below
+        brand: "ChargeTech",
+      },
+      {
+        id: "weatherproof",
+        title: "Weatherproof Switches",
+        description:
+          "IP-rated outdoor switches and sockets designed for harsh weather conditions.",
+        image: "/assets/switches/p6.png", // Use prompt below
+        brand: "OutdoorPro",
       },
     ],
     educationalSection: {
@@ -268,57 +278,69 @@ export const productCategories = {
     slug: "wires",
     heroImages: [
       {
-        url: "https://images.unsplash.com/photo-1507494924047-60b8ee826ca9?q=80&w=1600&auto=format&fit=crop",
-        alt: "High-quality electrical cables",
-        title: "Premium Electrical Cables",
+        url: "/assets/wires/w1.png", // Use prompt below
+        alt: "Premium electrical cables with copper conductors and quality insulation",
+        title: "Certified Electrical Cables",
       },
       {
-        url: "https://images.unsplash.com/photo-1621905252507-b35492cc74b4?q=80&w=1600&auto=format&fit=crop",
-        alt: "Professional wiring installation",
-        title: "Professional Grade Wiring",
+        url: "/assets/wires/w2.png", // Use prompt below
+        alt: "Professional electrical wiring installation in progress",
+        title: "Professional Installation Systems",
       },
       {
-        url: "https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?q=80&w=1600&auto=format&fit=crop",
-        alt: "Industrial electrical systems",
-        title: "Industrial Solutions",
+        url: "/assets/wires/w3.png", // Use prompt below
+        alt: "Industrial grade cables for heavy-duty applications",
+        title: "Industrial Cable Solutions",
       },
     ],
     categories: [
       {
-        id: "house-wires",
+        id: "house-wiring-cables",
         title: "House Wiring Cables",
         description:
-          "ISI certified cables for residential electrical installations with superior insulation.",
-        image:
-          "https://images.unsplash.com/photo-1507494924047-60b8ee826ca9?q=80&w=800&auto=format&fit=crop",
-        brand: "HomeSafe",
+          "ISI-certified PVC insulated cables for residential electrical systems with flame-retardant properties and superior conductivity.",
+        image: "/assets/wires/w1.png", // Use prompt below
+        brand: "ResidentialPro",
       },
       {
         id: "flexible-cables",
-        title: "Flexible Cables",
+        title: "Flexible Multi-Core Cables",
         description:
-          "Multi-strand flexible cables perfect for appliances and portable connections.",
-        image:
-          "https://images.unsplash.com/photo-1621905252507-b35492cc74b4?q=80&w=800&auto=format&fit=crop",
-        brand: "FlexPower",
+          "Stranded copper cables with PVC sheathing, ideal for appliances, extensions, and movable electrical connections.",
+        image: "/assets/wires/w2.png", // Use prompt below
+        brand: "FlexiPower",
       },
       {
-        id: "coaxial-cables",
-        title: "Coaxial Cables",
+        id: "coaxial-data-cables",
+        title: "Coaxial & Data Cables",
         description:
-          "High-frequency cables for TV, internet, and communication systems.",
-        image:
-          "https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?q=80&w=800&auto=format&fit=crop",
-        brand: "SignalMax",
+          "High-frequency cables for television, broadband internet, and communication networks with superior signal transmission.",
+        image: "/assets/wires/w3.png", // Use prompt below
+        brand: "DataLink",
       },
       {
         id: "armoured-cables",
-        title: "Armoured Cables",
+        title: "Armoured Power Cables",
         description:
-          "Heavy-duty cables with steel wire armour for industrial and underground applications.",
-        image:
-          "https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?q=80&w=800&auto=format&fit=crop",
-        brand: "IndustrialPro",
+          "Steel wire armoured (SWA) cables for underground, outdoor, and industrial installations requiring mechanical protection.",
+        image: "/assets/wires/p4.png", // Use prompt below
+        brand: "HeavyDuty",
+      },
+      {
+        id: "control-cables",
+        title: "Control & Instrumentation Cables",
+        description:
+          "Multi-core shielded cables for control panels, automation systems, and instrumentation applications.",
+        image: "/assets/wires/p5.png", // Use prompt below
+        brand: "AutoControl",
+      },
+      {
+        id: "solar-cables",
+        title: "Solar DC Cables",
+        description:
+          "UV-resistant, weather-proof DC cables specifically designed for solar panel installations and renewable energy systems.",
+        image: "/assets/wires/p6.png", // Use prompt below
+        brand: "SolarTech",
       },
     ],
     educationalSection: {
